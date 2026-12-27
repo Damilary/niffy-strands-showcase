@@ -1,0 +1,364 @@
+[
+  {
+    "slug": "signature-bone-straight",
+    "title": "Signature Bone Straight",
+    "category": "Weekend Luxury",
+    "texture": "Bone Straight",
+    "priceRange": "₦85,000 - ₦250,000",
+    "description": "Our premium super double-drawn bone straight unit with glass-like movement, a soft finish, and fullness that still reads expensive after install.",
+    "features": [
+      "Super Double Drawn",
+      "100% Virgin Human Hair",
+      "Heat Resistant",
+      "HD Melt Lace",
+      "Lace Frontal / Closure options"
+    ],
+    "lengths": ["10\"", "12\"", "14\"", "16\"", "18\"", "20\"", "22\"", "24\""],
+    "addOns": [
+      { "name": "Strand Care Kit", "price": "₦5,000" },
+      { "name": "Customization (Bleached/Plucked)", "price": "₦8,000" }
+    ],
+    "images": [
+      "/images/products/signature-bone-straight/hero.jpg",
+      "/images/products/signature-bone-straight/detail.jpg",
+      "/images/products/signature-bone-straight/support.jpg"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I'm interested in the Signature Bone Straight wig. Can I get more details on the right length for me?",
+    "featured": true,
+    "sortOrder": 1,
+    "badges": ["Best Seller", "Soft Girl Staple"],
+    "stockNote": "Fast-moving texture. Best to confirm your length early.",
+    "deliveryNote": "Available for nationwide delivery after WhatsApp confirmation and payment.",
+    "proofSnippet": "Most-requested straight unit for polished, camera-ready installs.",
+    "packagingNote": "Arrives in our signature pink silk drawstring bag with a gold-foil care card and a soft-luxury scent spritz.",
+    "deliveryTimeline": "Lagos: 24h | Nationwide: 2-3 days",
+    "popularity": "Top Seller",
+    "salesCount": "120+",
+    "faq": [
+      {
+        "question": "Is it beginner friendly?",
+        "answer": "Yes. It is one of the easiest textures to wear if you want a clean, soft finish with minimal styling stress."
+      },
+      {
+        "question": "How full does it look in person?",
+        "answer": "This unit is positioned as a premium full look, especially in the super double-drawn lengths."
+      }
+    ]
+  },
+  {
+    "slug": "luxury-deep-wave",
+    "title": "Luxury Deep Wave",
+    "category": "Weekend Luxury",
+    "texture": "Deep Wave",
+    "priceRange": "₦95,000 - ₦280,000",
+    "description": "Full, bouncy, and photogenic curls built for premium soft-glam wear, vacation content, and high-confidence everyday looks.",
+    "features": [
+      "High Density",
+      "Soft, tangle-free curls",
+      "HD Melt Lace (Seamless)",
+      "Pre-plucked hairline",
+      "Breathable cap"
+    ],
+    "lengths": ["12\"", "14\"", "16\"", "18\"", "20\"", "22\"", "24\"", "26\""],
+    "addOns": [
+      { "name": "Curl Defining Mousse", "price": "₦4,500" },
+      { "name": "Silk Storage Bag", "price": "₦2,500" }
+    ],
+    "images": [
+      "/images/products/luxury-deep-wave/hero.jpg",
+      "/images/products/luxury-deep-wave/detail.jpg",
+      "/images/products/luxury-deep-wave/support.jpg"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I'm obsessed with the Luxury Deep Wave. Do you have the best length for a full soft look in stock?",
+    "featured": true,
+    "sortOrder": 2,
+    "badges": ["Best Seller", "Full Volume"],
+    "stockNote": "Popular lengths can move quickly during weekends and promo windows.",
+    "deliveryNote": "Delivery timing depends on length and whether customization is added.",
+    "proofSnippet": "Strong choice for buyers who want visible fullness and a richer soft-glam finish.",
+    "packagingNote": "Packaged in a premium breathable mesh bag to maintain curl definition, includes a silk storage pouch.",
+    "deliveryTimeline": "Lagos: 24h | Nationwide: 3 days",
+    "popularity": "Trending",
+    "salesCount": "85+",
+    "faq": [
+      {
+        "question": "Does it hold definition after wear?",
+        "answer": "Yes, especially when paired with mousse and proper storage between wears."
+      },
+      {
+        "question": "Is it good for everyday wear?",
+        "answer": "Yes, if you like fuller movement and are comfortable with light curl maintenance."
+      }
+    ]
+  },
+  {
+    "slug": "soft-water-wave",
+    "title": "Soft Water Wave",
+    "category": "Weekend Luxury",
+    "texture": "Water Wave",
+    "priceRange": "₦92,000 - ₦260,000",
+    "description": "A soft, wet-luxe texture that gives movement, shine, and an effortless glow without looking stiff or heavy.",
+    "features": [
+      "Defined wave pattern",
+      "Natural shine",
+      "Soft-density finish",
+      "Frontal or closure ready"
+    ],
+    "lengths": ["12\"", "14\"", "16\"", "18\"", "20\"", "22\"", "24\""],
+    "addOns": [
+      { "name": "Curl Defining Mousse", "price": "₦4,500" },
+      { "name": "Customization (Bleached/Plucked)", "price": "₦8,000" }
+    ],
+    "images": [
+      "/images/products/soft-water-wave/hero.jpg",
+      "/images/products/soft-water-wave/detail.jpg",
+      "/images/products/soft-water-wave/support.jpg"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I want the Soft Water Wave. Can you help me choose a soft, flattering length?",
+    "featured": true,
+    "sortOrder": 3,
+    "badges": ["Trending", "Vacation Favorite"],
+    "stockNote": "Best reserved early if you need it for a date or trip weekend.",
+    "deliveryNote": "Customization and styling requests may extend preparation slightly.",
+    "proofSnippet": "Chosen for soft-glow looks where movement and definition matter more than stiffness.",
+    "packagingNote": "Delivered in a travel-ready waterproof bag with a mini curl-defining guide.",
+    "deliveryTimeline": "Lagos: 24h | Nationwide: 2-3 days",
+    "popularity": "Vacation Fave",
+    "salesCount": "64+",
+    "faq": [
+      {
+        "question": "Will it still look soft in person?",
+        "answer": "Yes. This texture is selected for a softer, more fluid finish rather than a very tight curl pattern."
+      },
+      {
+        "question": "Who is it best for?",
+        "answer": "Buyers who want effortless texture without losing the premium polished feel."
+      }
+    ]
+  },
+  {
+    "slug": "classic-body-wave",
+    "title": "Classic Body Wave",
+    "category": "Campus Soft",
+    "texture": "Body Wave",
+    "priceRange": "₦88,000 - ₦240,000",
+    "description": "A soft-luxury body wave built for girls who want movement, polish, and a premium everyday silhouette.",
+    "features": [
+      "Soft body-wave flow",
+      "Heat-friendly restyling",
+      "Natural-density finish",
+      "Closure and frontal options"
+    ],
+    "lengths": ["10\"", "12\"", "14\"", "16\"", "18\"", "20\"", "22\""],
+    "addOns": [
+      { "name": "Silk Storage Bag", "price": "₦2,500" },
+      { "name": "Customization (Bleached/Plucked)", "price": "₦8,000" }
+    ],
+    "images": [
+      "/images/products/classic-body-wave/hero.jpg",
+      "/images/products/classic-body-wave/detail.jpg",
+      "/images/products/classic-body-wave/support.jpg"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I'm interested in the Classic Body Wave. Is it available in a soft everyday length?",
+    "featured": true,
+    "sortOrder": 4,
+    "badges": ["Everyday Luxury"],
+    "stockNote": "Steady stock, but longer lengths are usually the first to go.",
+    "deliveryNote": "Straightforward fulfillment for standard orders without heavy custom work.",
+    "proofSnippet": "A safer everyday choice for buyers who want movement without very defined curls.",
+    "packagingNote": "Arrives in a classic Niffy Strands pink box with a luxury satin wrap.",
+    "deliveryTimeline": "Lagos: 24h | Nationwide: 2 days",
+    "popularity": "Everyday Staple",
+    "salesCount": "150+",
+    "faq": [
+      {
+        "question": "Can I restyle it easily?",
+        "answer": "Yes. This texture works well if you like switching between soft waves and a smoother finish."
+      },
+      {
+        "question": "Who usually buys this texture?",
+        "answer": "It suits buyers who want premium softness with less maintenance drama."
+      }
+    ]
+  },
+  {
+    "slug": "hd-frontal-luxe",
+    "title": "HD Frontal Luxe",
+    "category": "Install Ready",
+    "texture": "HD Frontal",
+    "priceRange": "₦120,000 - ₦320,000",
+    "description": "A premium frontal-forward unit built for scalp-like installs, cleaner photography, and a more elevated soft-glam finish.",
+    "features": [
+      "HD lace finish",
+      "Scalp-like install potential",
+      "Premium frontal construction",
+      "Ready for customization"
+    ],
+    "lengths": ["14\"", "16\"", "18\"", "20\"", "22\"", "24\""],
+    "addOns": [
+      { "name": "Customization (Bleached/Plucked)", "price": "₦8,000" },
+      { "name": "Glueless Setup", "price": "₦10,000" }
+    ],
+    "images": [
+      "/images/products/hd-frontal-luxe/hero.jpg",
+      "/images/products/hd-frontal-luxe/detail.jpg",
+      "/images/products/hd-frontal-luxe/support.jpg"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I want the HD Frontal Luxe. Can you guide me on the best option for a scalp-like install?",
+    "featured": false,
+    "sortOrder": 5,
+    "badges": ["Premium", "Install Ready"],
+    "stockNote": "Higher-touch unit. Best to confirm lace and customization preference before payment.",
+    "deliveryNote": "Timing depends on frontal prep and glueless/custom requests.",
+    "proofSnippet": "Designed for buyers who care deeply about lace quality and install realism.",
+    "packagingNote": "Double-boxed for lace protection, includes an HD-lace melt band and professional care instructions.",
+    "deliveryTimeline": "Lagos: 48h (Customization) | Nationwide: 3-4 days",
+    "popularity": "Pro Choice",
+    "salesCount": "42+",
+    "faq": [
+      {
+        "question": "Is this beginner friendly?",
+        "answer": "It is more premium and install-led, so it suits buyers who want a stronger finish and are ready for a more tailored setup."
+      },
+      {
+        "question": "Why is it priced higher?",
+        "answer": "The lace and frontal construction place it in a more premium category than simpler units."
+      }
+    ]
+  },
+  {
+    "slug": "everyday-closure-unit",
+    "title": "Everyday Closure Unit",
+    "category": "Corporate Soft",
+    "texture": "Closure Unit",
+    "priceRange": "₦78,000 - ₦210,000",
+    "description": "A more straightforward, soft-luxury closure unit for girls who want ease, polish, and lower-stress daily wear.",
+    "features": [
+      "Easy-to-wear closure setup",
+      "Lower-maintenance finish",
+      "Soft everyday polish",
+      "Beginner-friendly structure"
+    ],
+    "lengths": ["10\"", "12\"", "14\"", "16\"", "18\"", "20\""],
+    "addOns": [
+      { "name": "Strand Care Kit", "price": "₦5,000" },
+      { "name": "Styling Finish", "price": "₦3,000" }
+    ],
+    "images": [
+      "/images/products/everyday-closure-unit/hero.jpg",
+      "/images/products/everyday-closure-unit/detail.jpg",
+      "/images/products/everyday-closure-unit/support.jpg"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I'm interested in the Everyday Closure Unit. Is it good for a neat, easy everyday look?",
+    "featured": false,
+    "sortOrder": 6,
+    "badges": ["Beginner Friendly", "Easy Wear"],
+    "stockNote": "A strong entry-point unit for first-time buyers and repeat everyday wearers.",
+    "deliveryNote": "Usually one of the smoother units to prep and fulfill.",
+    "proofSnippet": "Popular with buyers who want a neat finish without heavy frontal management.",
+    "packagingNote": "Clean, minimal packaging in our signature pink mailer with a beginner-friendly install guide.",
+    "deliveryTimeline": "Lagos: 24h | Nationwide: 2 days",
+    "popularity": "Beginner Fave",
+    "salesCount": "210+",
+    "faq": [
+      {
+        "question": "Is it easier than a frontal?",
+        "answer": "Yes. This is the easier route if you want premium polish with less install complexity."
+      },
+      {
+        "question": "Is it still premium enough for photos?",
+        "answer": "Yes. It is positioned as easier wear, not lower taste."
+      }
+    ]
+  },
+  {
+    "slug": "soft-curl-bob",
+    "title": "Soft Curl Bob",
+    "category": "Campus Soft",
+    "texture": "Curly Bob",
+    "priceRange": "₦72,000 - ₦160,000",
+    "description": "A playful but still premium bob for girls who want softness, bounce, and a lighter silhouette that feels stylish without trying too hard.",
+    "features": [
+      "Lightweight bob cut",
+      "Soft defined curls",
+      "Face-framing shape",
+      "Easy styling upkeep"
+    ],
+    "lengths": ["8\"", "10\"", "12\"", "14\""],
+    "addOns": [
+      { "name": "Curl Defining Mousse", "price": "₦4,500" },
+      { "name": "Silk Storage Bag", "price": "₦2,500" }
+    ],
+    "images": [
+      "/images/products/soft-curl-bob/hero.jpg",
+      "/images/products/soft-curl-bob/detail.jpg",
+      "/images/products/soft-curl-bob/support.jpg"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I want the Soft Curl Bob. Can you tell me the best length for a playful soft-luxury look?",
+    "featured": false,
+    "sortOrder": 7,
+    "badges": ["Cute Length", "Soft Volume"],
+    "stockNote": "Shorter lengths are easier to restock, but custom curl finishes should be reserved early.",
+    "deliveryNote": "A good option for faster-turn styling if stock is confirmed.",
+    "proofSnippet": "Best for buyers who want personality, softness, and less weight.",
+    "packagingNote": "Delivered in a compact pink storage bag with a styling pick for bouncy curls.",
+    "deliveryTimeline": "Lagos: 24h | Nationwide: 2-3 days",
+    "popularity": "Stylist Choice",
+    "salesCount": "58+",
+    "faq": [
+      {
+        "question": "Is it still premium even though it's shorter?",
+        "answer": "Yes. The cut is lighter, but the finish and softness are still positioned as premium."
+      },
+      {
+        "question": "Who is this best for?",
+        "answer": "Girls who want something stylish, soft, and low-drama without long-length maintenance."
+      }
+    ]
+  },
+  {
+    "slug": "rich-yaki-straight",
+    "title": "Rich Yaki Straight",
+    "category": "Corporate Soft",
+    "texture": "Yaki Straight",
+    "priceRange": "₦90,000 - ₦230,000",
+    "description": "A fuller, more textured straight finish that feels realistic, rich, and premium without looking too silky or flat.",
+    "features": [
+      "Textured straight finish",
+      "Realistic volume",
+      "Soft fullness",
+      "Strong for natural-looking blends"
+    ],
+    "lengths": ["12\"", "14\"", "16\"", "18\"", "20\"", "22\""],
+    "addOns": [
+      { "name": "Strand Care Kit", "price": "₦5,000" },
+      { "name": "Customization (Bleached/Plucked)", "price": "₦8,000" }
+    ],
+    "images": [
+      "/images/products/rich-yaki-straight/hero.jpg",
+      "/images/products/rich-yaki-straight/detail.jpg",
+      "/images/products/rich-yaki-straight/support.jpg"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I want the Rich Yaki Straight. Can you help me choose the best length for a fuller natural finish?",
+    "featured": false,
+    "sortOrder": 8,
+    "badges": ["Natural Finish", "Soft Fullness"],
+    "stockNote": "Ideal for buyers who want a richer straight texture rather than a very silky look.",
+    "deliveryNote": "Delivery timing depends on stock confirmation and optional prep.",
+    "proofSnippet": "A strong option when realism and fullness matter more than mirror-silk shine.",
+    "packagingNote": "Arrives in a textured cream bag with a focus on volume preservation and care.",
+    "deliveryTimeline": "Lagos: 24h | Nationwide: 3 days",
+    "popularity": "New Favorite",
+    "salesCount": "39+",
+    "faq": [
+      {
+        "question": "How is this different from bone straight?",
+        "answer": "This has more texture and realism, while bone straight reads smoother and more glass-like."
+      },
+      {
+        "question": "Is it still soft?",
+        "answer": "Yes. It is textured and fuller, but still positioned within the soft-luxury finish."
+      }
+    ]
+  }
+]

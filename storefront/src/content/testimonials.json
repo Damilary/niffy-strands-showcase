@@ -1,0 +1,44 @@
+[
+  {
+    "id": "t1",
+    "customerName": "Sarah J.",
+    "location": "Lagos",
+    "quote": "The hair stayed full, soft, and clean-looking after install. I also liked that they explained the right length and care kit before I paid.",
+    "proof": "Repeat client • Signature Bone Straight + care kit"
+  },
+  {
+    "id": "t2",
+    "customerName": "Amaka L.",
+    "location": "Abuja",
+    "quote": "I came for the unit and stayed for the revamp service. It made the brand feel more premium than most vendors I see online because the follow-up did not end after delivery.",
+    "proof": "Customer feedback • Revamp return"
+  },
+  {
+    "id": "t3",
+    "customerName": "Tolu W.",
+    "location": "Ibadan",
+    "quote": "What I liked most was that they helped me choose what would actually suit me before payment. It did not feel like pressure selling, and the closure unit was exactly the neat everyday look I wanted.",
+    "proof": "First-time buyer • Everyday Closure Unit"
+  },
+  {
+    "id": "t4",
+    "customerName": "Mariam K.",
+    "location": "Port Harcourt",
+    "quote": "The packaging, the finish, and the after-sale follow-up made it feel like a proper premium brand, not just another vendor page. Even the delivery updates felt organized.",
+    "proof": "Delivery proof • Luxury Deep Wave order"
+  },
+  {
+    "id": "t5",
+    "customerName": "Kemi A.",
+    "location": "Ilorin",
+    "quote": "The revamp service saved me from replacing a unit too early. It came back softer, neater, and ready for another round of installs.",
+    "proof": "Service proof • Full Wig Revamp"
+  },
+  {
+    "id": "t6",
+    "customerName": "Ada N.",
+    "location": "Enugu",
+    "quote": "I loved that they were honest about delivery timing because I added customization. It made the entire order feel more trustworthy.",
+    "proof": "Order proof • HD Frontal Luxe + customization"
+  }
+]

@@ -1,0 +1,178 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FFF8FA;
+  --foreground: #2D2025;
+  --primary: #C63D68;
+  --primary-foreground: #FFFFFF;
+  --secondary: #4B3038;
+  --secondary-foreground: #FFFFFF;
+  --accent: #E9A7BA;
+  --accent-foreground: #3A242B;
+  --card: #FFFFFF;
+  --muted: #F8E9EE;
+  --muted-foreground: #765D66;
+  --border: #EFD5DE;
+  --champagne: #D8B66A;
+  --rose-soft: #FBE5EC;
+  --espresso: #2D2025;
+  
+  /* Luxury Motion Curve */
+  --ease-luxury: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-heritage-gold: var(--champagne);
+  --color-niffy-pink: var(--primary);
+  --color-rose-soft: var(--rose-soft);
+  --color-espresso: var(--espresso);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+}
+
+/* Cinematic Noise Overlay */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  opacity: 0.03;
+  pointer-events: none;
+  z-index: 1;
+}
+
+h1, h2, h3, h4, .font-serif {
+  font-family: var(--font-playfair), serif;
+  letter-spacing: 0;
+}
+
+.font-price {
+  font-family: var(--font-price), var(--font-inter), system-ui, sans-serif;
+  font-feature-settings: "ss01" 1, "cv02" 1, "cv03" 1;
+}
+
+.glass-morphism {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.soft-shadow {
+  box-shadow: 0 30px 60px -12px rgba(45, 36, 36, 0.08);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Modern Motion System */
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slide-up {
+  from { 
+    opacity: 0; 
+    transform: translateY(30px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 1.2s var(--ease-luxury) forwards;
+}
+
+.animate-fade-in-delayed {
+  animation: fade-in 1.2s var(--ease-luxury) 0.3s forwards;
+  opacity: 0;
+}
+
+.animate-slide-up {
+  animation: slide-up 1s var(--ease-luxury) forwards;
+}
+
+.animate-slide-up-delayed {
+  animation: slide-up 1s var(--ease-luxury) 0.2s forwards;
+  opacity: 0;
+}
+
+.site-shell {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 76rem;
+  padding-inline: 1.5rem;
+}
+
+/* Image Lightbox Animations */
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.animate-scale-in {
+  animation: scale-in 0.3s var(--ease-luxury) forwards;
+}
+
+/* Line clamp utility */
+.line-clamp-4 {
+  display: -webkit-box;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes niffy-countdown {
+  from {
+    stroke-dashoffset: 100;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes niffy-slide-progress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}

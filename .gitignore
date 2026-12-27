@@ -1,0 +1,13 @@
+# Local settings and credentials
+.env*
+*.pem
+*.key
+
+# Dependencies and generated files
+node_modules/
+.next/
+out/
+coverage/
+*.log
+*.tsbuildinfo
+next-env.d.ts

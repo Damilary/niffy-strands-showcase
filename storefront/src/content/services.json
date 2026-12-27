@@ -1,0 +1,76 @@
+[
+  {
+    "slug": "full-wig-revamp",
+    "title": "Full Wig Revamp",
+    "serviceType": "Maintenance",
+    "priceLabel": "From ₦15,000",
+    "turnaround": "3-5 Working Days",
+    "description": "The ultimate spa day for your wig. We detangle, deep wash, condition, and restyle your unit to look brand new.",
+    "benefits": [
+      "Restores shine and softness",
+      "Professional styling (Straight/Curled)",
+      "Elastic band replacement included",
+      "Lace cleaning"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I'd like to book a Full Revamp for my wig. When can I send it in?"
+  },
+  {
+    "slug": "knot-bleaching-plucking",
+    "title": "Customization Only",
+    "serviceType": "Styling",
+    "priceLabel": "₦8,000",
+    "turnaround": "48 Hours",
+    "description": "Get that 'scalp' look. We professionally bleach the knots and pluck the hairline for a natural, seamless install.",
+    "benefits": [
+      "Natural-looking hairline",
+      "Seamless lace blend",
+      "Anti-shedding sealing"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I have a new unit that needs customization. Are you free this week?"
+  },
+  {
+    "slug": "professional-coloring",
+    "title": "The Color Bar",
+    "serviceType": "Customization",
+    "priceLabel": "From ₦12,000",
+    "turnaround": "5-7 Working Days",
+    "description": "Switch up your look with our professional coloring service. From jet black to warm autumn tones.",
+    "benefits": [
+      "Vibrant, long-lasting color",
+      "Hair health prioritized",
+      "Custom shade matching"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I want to color my wig [Color Name]. Can you give me a quote?"
+  },
+  {
+    "slug": "ventilation-services",
+    "title": "Ventilation Services",
+    "serviceType": "Maintenance",
+    "priceLabel": "From ₦4,000",
+    "turnaround": "3-5 Working Days",
+    "description": "Professional ventilation for your closures and frontals. HD lace available upon request.",
+    "benefits": [
+      "Closures (2x4, 2x6, 4x4, 5x5, 6x6, 7x7) ranging from ₦4,000 to ₦15,000",
+      "Frontals (13x4, 13x6) ranging from ₦12,000 to ₦16,000",
+      "Refilling of bald lace available"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I need ventilation service for my lace. Can we discuss the details?"
+  },
+  {
+    "slug": "wigging-and-styling",
+    "title": "Wigging and Styling",
+    "serviceType": "Styling",
+    "priceLabel": "From ₦3,000",
+    "turnaround": "3-5 Working Days",
+    "description": "Expert wig construction and styling to give you that flawless look.",
+    "benefits": [
+      "Wigging only: ₦3,000",
+      "Styling only: ₦3,000",
+      "Closure wigging & styling: ₦6,000",
+      "Frontal wigging & styling: ₦8,000",
+      "Revamping and styling: ₦8,000",
+      "Glueless setup: ₦10,000"
+    ],
+    "whatsappTemplate": "Hi Love! 💗 I'd like to book a Wigging and Styling service."
+  }
+]

@@ -1,10 +1,10 @@
-# Niffy Strands Showcase
+# Niffy Strands
 
-I built this storefront to make it easier to compare wigs and hair services before starting a conversation on WhatsApp. You can browse the catalog, see product photos up close, and put your choices into a prefilled order message.
+I built Niffy Strands as a luxury hair-commerce storefront and digital operations platform so customers can compare wigs and hair services, inspect product photos up close, and build a prefilled WhatsApp order inquiry seamlessly.
 
-## Preview locally
+## Run locally
 
-With permission to run the source, use Node.js 20.9 or newer and npm:
+Use Node.js 20.9 or newer and npm:
 
 ```sh
 cd storefront
@@ -14,10 +14,10 @@ npm run dev
 
 Open http://localhost:9898. The catalog uses bundled product data when `DATABASE_URL` is unset. Next.js fetches Google Fonts during compilation, so the first compile may need internet access.
 
-The default WhatsApp destination is a placeholder. To preview links with a number you control, set `NEXT_PUBLIC_WHATSAPP_NUMBER` to digits only, including the country code, before starting the app. Do not use real customer data in this demo. The storefront does not take payments.
+The default WhatsApp destination is a placeholder. Set `NEXT_PUBLIC_WHATSAPP_NUMBER` to digits only (including country code) before starting the app to test live handoff links.
 
-Run `npm test`, `npm run typecheck`, and `npm run lint` from `storefront/` to check changes.
+Run `npm test`, `npm run typecheck`, and `npm run lint` from `storefront/` to verify changes.
 
-## Rights
+## License
 
-The project is source-available for inspection, not open source. All rights reserved. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+All rights reserved. See [LICENSE](LICENSE) and [NOTICE](NOTICE).

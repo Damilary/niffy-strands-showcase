@@ -1,6 +1,6 @@
 # Niffy Strands
 
-I built Niffy Strands as a luxury hair-commerce storefront and digital operations platform so customers can compare wigs and hair services, inspect product photos up close, and build a prefilled WhatsApp order inquiry seamlessly.
+I built Niffy Strands as a luxury hair-commerce storefront and digital operations platform after seeing how much sales time went into repetitive DM back-and-forth over specs, lengths, and prices. Customers can compare wigs and hair services, inspect product photos up close, and generate a prefilled WhatsApp order inquiry in one step.
 
 ## Run locally
 
@@ -20,4 +20,4 @@ Run `npm test`, `npm run typecheck`, and `npm run lint` from `storefront/` to ve
 
 ## License
 
-All rights reserved. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
+Built by Abdulrahman Damilare Jimoh ([Veloce Creative](https://github.com/veloce-creative)). All rights reserved. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
